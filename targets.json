@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "sample_id": "vuln_003344",
+    "repo": "DSpace/DSpace",
+    "ref": "28eb8158210d41168a62ed5f9e044f754513bc37",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_000964",
+    "repo": "apache/mina-sshd",
+    "ref": "a61e93035f06bff8fc622ad94870fb773d48b9f0",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_003952",
+    "repo": "JanssenProject/jans",
+    "ref": "92eea4d4637f1cae16ad2f07b2c16378ff3fc5f1",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_001542",
+    "repo": "apache/tapestry-5",
+    "ref": "5ad5257fdfacbad2c7c480fdf2afa15d9a37e6b0",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_000498",
+    "repo": "apache/dolphinscheduler",
+    "ref": "b5eddc0ce85d379080a51bf2162477f7d8c1b7d2",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_006106",
+    "repo": "mozilla/rhino",
+    "ref": "2bcf4c43deace35f1f57d86377c6767b0608986e",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_002981",
+    "repo": "bonitasoft/bonita-connector-webservice",
+    "ref": "a12ad691c05af19e9061d7949b6b828ce48815d5",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_005058",
+    "repo": "jenkinsci/opentelemetry-plugin",
+    "ref": "f5a4ec123769096ad9a4930ede56588b0fee40f3",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_005023",
+    "repo": "jenkinsci/metrics-plugin",
+    "ref": "9810480370d4c5e04a2b710934db5461bde0d1b6",
+    "lang": "java"
+  },
+  {
+    "sample_id": "vuln_002976",
+    "repo": "Blazemeter/blazemeter-jenkins-plugin",
+    "ref": "11ec94f68136a0612ae1b37b5370053132cb2528",
+    "lang": "java"
+  }
+]
