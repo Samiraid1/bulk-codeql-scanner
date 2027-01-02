@@ -1,0 +1,8 @@
+[
+  {
+    "repo": "Samiraid1/bulk-codeql-scanner",
+    "ref": "main",
+    "lang": "javascript-typescript",
+    "sample_id": "bulk-codeql-scanner"
+  }
+]
