@@ -16,7 +16,7 @@ jobs:
             echo "::error::targets.json not found in repository root!"
             exit 1
           fi
-          MATRIX=$(jq -c . targets.json)
+          MATRIX=$(jq -c '{include: .}' targets.json)
           echo "Generated matrix: $MATRIX"
           echo "matrix=$MATRIX" >> "$GITHUB_OUTPUT"
 
@@ -26,8 +26,7 @@ jobs:
     strategy:
       fail-fast: false
       max-parallel: 5
-      matrix:
-        include: ${{ fromJson(needs.prepare.outputs.matrix) }}
+      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
     permissions:
       actions: read
       contents: read
