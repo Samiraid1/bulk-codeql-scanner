@@ -12,7 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - id: set-matrix
         run: |
-          echo "matrix=$(jq -c . targets.json)" >> "$GITHUB_OUTPUT"
+          if [ ! -f targets.json ]; then
+            echo "::error::targets.json not found in repository root!"
+            exit 1
+          fi
+          MATRIX=$(jq -c . targets.json)
+          echo "Generated matrix: $MATRIX"
+          echo "matrix=$MATRIX" >> "$GITHUB_OUTPUT"
 
   scan:
     needs: prepare
